@@ -31,6 +31,7 @@ mod score_cache;
 use score_cache::ScoresCache;
 mod cleaners;
 mod stat_server;
+mod tss_server;
 mod udp_server;
 mod utils;
 use crate::Config;
