@@ -191,6 +191,7 @@ impl Server {
 			install_signal_handlers(&term_watch);
 
 			self.start_udp_server(term_watch.clone()).await?;
+			self.start_tss_server(term_watch.clone()).await?;
 			self.start_stat_server(term_watch.clone(), self.game_tracker.clone()).await?;
 			self.start_public_api_server(term_watch.clone()).await?;
 			self.start_cleaner_task(term_watch.clone(), self.db_pool.clone(), self.client_infos.clone()).await;
